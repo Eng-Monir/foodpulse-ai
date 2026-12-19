@@ -1,0 +1,12 @@
+FOODPULSE AI 3.0 - INÍCIO RÁPIDO
+1. Encerre a versão anterior com Ctrl+C na janela do servidor.
+2. Extraia este ZIP em uma pasta nova (não sobrescreva a versão 2).
+3. Mantenha o Ollama aberto; se necessário baixe qwen2.5:0.5b.
+4. Execute INICIAR_NO_WINDOWS.bat e acesse http://127.0.0.1:5000.
+5. Em Insights & ações, teste Classificar texto e Avaliar modelo.
+6. Clique em Analisar com IA real; aguarde até cinco minutos.
+7. Para parar o servidor: Ctrl+C na janela do terminal.
+
+A versão anterior e seu banco permanecem intactos. A versão 3 inicia com dados demonstrativos. Se precisar preservar registros próprios, leia a instrução de migração no README antes de abrir a nova versão.
+Python 3.10 ou superior; sem Replit, API paga ou assinatura.
+A integração Ollama v3 precisa ser verificada no seu computador. As métricas são de exemplos sintéticos, não de dados reais.
