@@ -1,0 +1,27 @@
+{
+  "data": "synthetic",
+  "v2": {
+    "correct": 33,
+    "total": 48,
+    "accuracy": 0.6875,
+    "regressions": [
+      {
+        "text": "A comida estava fria e o pedido chegou muito atrasado.",
+        "expected": "Negativo",
+        "predicted": "Positivo"
+      }
+    ]
+  },
+  "v3": {
+    "correct": 39,
+    "total": 48,
+    "accuracy": 0.8125,
+    "regressions": [
+      {
+        "text": "A comida estava fria e o pedido chegou muito atrasado.",
+        "expected": "Negativo",
+        "predicted": "Negativo"
+      }
+    ]
+  }
+}
