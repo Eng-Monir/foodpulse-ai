@@ -1,0 +1,301 @@
+{
+  "training_examples": 144,
+  "test_examples": 48,
+  "correct": 39,
+  "accuracy": 0.8125,
+  "macro": {
+    "precision": 0.8423,
+    "recall": 0.8122,
+    "f1": 0.8143
+  },
+  "per_class": {
+    "Positivo": {
+      "precision": 0.8125,
+      "recall": 0.8666666666666667,
+      "f1": 0.8387096774193549,
+      "support": 15
+    },
+    "Negativo": {
+      "precision": 0.7142857142857143,
+      "recall": 0.8823529411764706,
+      "f1": 0.7894736842105262,
+      "support": 17
+    },
+    "Neutro": {
+      "precision": 1.0,
+      "recall": 0.6875,
+      "f1": 0.8148148148148148,
+      "support": 16
+    }
+  },
+  "confusion_matrix": {
+    "Positivo": {
+      "Positivo": 13,
+      "Negativo": 2,
+      "Neutro": 0,
+      "Indeterminado": 0
+    },
+    "Negativo": {
+      "Positivo": 2,
+      "Negativo": 15,
+      "Neutro": 0,
+      "Indeterminado": 0
+    },
+    "Neutro": {
+      "Positivo": 1,
+      "Negativo": 4,
+      "Neutro": 11,
+      "Indeterminado": 0
+    }
+  },
+  "predictions": [
+    {
+      "text": "gostei do sabor delicioso",
+      "expected": "Positivo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "atendimento gentil e rápido",
+      "expected": "Positivo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "recomendo a refeição excelente",
+      "expected": "Positivo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "ingredientes frescos e preço justo",
+      "expected": "Positivo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "pedido atrasou e ficou frio",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "embalagem vazou durante a entrega",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "aplicativo travou de novo",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "atendimento lento e grosseiro",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "paguei com cartão no pedido",
+      "expected": "Neutro",
+      "predicted": "Neutro"
+    },
+    {
+      "text": "escolhi duas opções do menu",
+      "expected": "Neutro",
+      "predicted": "Neutro"
+    },
+    {
+      "text": "recebi o pedido às nove",
+      "expected": "Neutro",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "solicitei retirada no endereço indicado",
+      "expected": "Neutro",
+      "predicted": "Neutro"
+    },
+    {
+      "text": "o jantar estava saboroso e quente",
+      "expected": "Positivo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "entregador educado e muito pontual",
+      "expected": "Positivo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "recomendo os pratos bem temperados",
+      "expected": "Positivo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "não houve demora e o pacote veio intacto",
+      "expected": "Positivo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "adorei a atenção da equipe",
+      "expected": "Positivo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "o pedido chegou rapidinho sem problemas",
+      "expected": "Positivo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "a porção foi generosa e gostosa",
+      "expected": "Positivo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "o suporte solucionou a cobrança",
+      "expected": "Positivo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "o aplicativo foi simples de usar",
+      "expected": "Positivo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "a comida foi incrível voltarei",
+      "expected": "Positivo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "o almoço chegou totalmente gelado",
+      "expected": "Negativo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "o motorista demorou quase duas horas",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "não gostei da carne",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "a entrega foi atrasada e o molho derramou",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "não consegui finalizar o pagamento",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "a porção estava queimada",
+      "expected": "Negativo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "fiquei decepcionado com o lanche",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "o pedido chegou aberto e incompleto",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "o atendimento não foi bom",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "a promoção não funcionou no aplicativo",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "o menu inclui cinco tipos de pizza",
+      "expected": "Neutro",
+      "predicted": "Neutro"
+    },
+    {
+      "text": "pedi o almoço pelo site",
+      "expected": "Neutro",
+      "predicted": "Neutro"
+    },
+    {
+      "text": "paguei por pix e recebi comprovante",
+      "expected": "Neutro",
+      "predicted": "Neutro"
+    },
+    {
+      "text": "o pacote tem etiqueta com a nota",
+      "expected": "Neutro",
+      "predicted": "Neutro"
+    },
+    {
+      "text": "retirei duas porções no balcão",
+      "expected": "Neutro",
+      "predicted": "Neutro"
+    },
+    {
+      "text": "a entrega ocorreu pela manhã",
+      "expected": "Neutro",
+      "predicted": "Neutro"
+    },
+    {
+      "text": "escolhi a bebida sem açúcar",
+      "expected": "Neutro",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "o pedido consta no aplicativo",
+      "expected": "Neutro",
+      "predicted": "Neutro"
+    },
+    {
+      "text": "a compra foi registrada na sexta",
+      "expected": "Neutro",
+      "predicted": "Neutro"
+    },
+    {
+      "text": "o preço está no recibo",
+      "expected": "Neutro",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "o prato estava gostoso mas a entrega atrasou",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "a comida chegou fria porém o atendimento foi gentil",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "não foi ruim, gostei do almoço",
+      "expected": "Positivo",
+      "predicted": "Positivo"
+    },
+    {
+      "text": "a entrega foi boa mas a comida estava horrível",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "não tenho opinião sobre a qualidade",
+      "expected": "Neutro",
+      "predicted": "Negativo"
+    },
+    {
+      "text": "o entregador veio de bicicleta",
+      "expected": "Neutro",
+      "predicted": "Negativo"
+    }
+  ],
+  "regressions": [
+    {
+      "text": "A comida estava fria e o pedido chegou muito atrasado.",
+      "expected": "Negativo",
+      "predicted": "Negativo"
+    }
+  ],
+  "data": "synthetic"
+}
